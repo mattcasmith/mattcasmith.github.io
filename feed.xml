@@ -4,11 +4,20 @@
   <title>MattCASmith</title>
   <link href="https://mattcasmith.net/" rel="self"/>
   <link href="https://mattcasmith.net/feed.xml" rel="alternate" type="application/atom+xml"/>
-  <updated>2026-11-22T08:34:56+00:00</updated>
+  <updated>2026-11-29T09:33:34+00:00</updated>
   <id>https://mattcasmith.net/</id>
   <author>
     <name>MattCASmith</name>
   </author>
+  
+  <entry>
+    <title>GTA VI, the Gell-Mann amnesia effect, and presence</title>
+    <link href="https://mattcasmith.net/2026/11/29/gta-vi-gell-mann-amnesia-effect-presence" rel="alternate" type="text/html"/>
+    <published>2026-11-29T09:33:00+00:00</published>
+    <updated>2026-11-29T09:33:00+00:00</updated>
+    <id>https://mattcasmith.net/2026/11/29/gta-vi-gell-mann-amnesia-effect-presence</id>
+    <content type="html"><![CDATA[Algorithms reward speed and outrage, not accuracy. After the GTA VI launch, I saw how quickly negative, exaggerated claims spread – and why the quiet, useful stuff in tech never gets the same attention. | <a href="https://mattcasmith.net/2026/11/29/gta-vi-gell-mann-amnesia-effect-presence">Read full post >></a>]]></content>
+  </entry>
   
   <entry>
     <title>GTA VI's world is unpredictable and unprecedented</title>
@@ -89,15 +98,6 @@
     <updated>2026-09-27T16:21:00+00:00</updated>
     <id>https://mattcasmith.net/2026/09/27/free-trials-psychology</id>
     <content type="html"><![CDATA[Free trials are all the rage, but paid auto-renewals pose real risks to users' relationship with your brand. Is the short-term revenue boost worth giving customers a negative feeling that could last much longer? | <a href="https://mattcasmith.net/2026/09/27/free-trials-psychology">Read full post >></a>]]></content>
-  </entry>
-  
-  <entry>
-    <title>Field Notes 14 // Hospitals, grindset cafés, and Weezer</title>
-    <link href="https://mattcasmith.net/2026/09/20/field-notes-14-september-2026" rel="alternate" type="text/html"/>
-    <published>2026-09-20T08:03:00+00:00</published>
-    <updated>2026-09-20T08:03:00+00:00</updated>
-    <id>https://mattcasmith.net/2026/09/20/field-notes-14-september-2026</id>
-    <content type="html"><![CDATA[We can't stop bad things from happening to us, but we can change how we react. This month&#58; Hospital visits, LLMs that struggle to identify a car, London's new 24/7 grindset café, and a new Weezer album. | <a href="https://mattcasmith.net/2026/09/20/field-notes-14-september-2026">Read full post >></a>]]></content>
   </entry>
   
 </feed>
