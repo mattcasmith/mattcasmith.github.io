@@ -4,11 +4,20 @@
   <title>MattCASmith</title>
   <link href="https://mattcasmith.net/" rel="self"/>
   <link href="https://mattcasmith.net/feed.xml" rel="alternate" type="application/atom+xml"/>
-  <updated>2026-11-29T09:33:34+00:00</updated>
+  <updated>2026-12-06T11:49:48+00:00</updated>
   <id>https://mattcasmith.net/</id>
   <author>
     <name>MattCASmith</name>
   </author>
+  
+  <entry>
+    <title>AI's impact on cyber security is no longer hypothetical</title>
+    <link href="https://mattcasmith.net/2026/12/06/ai-cyber-security-artex-encryption" rel="alternate" type="text/html"/>
+    <published>2026-12-06T11:46:00+00:00</published>
+    <updated>2026-12-06T11:46:00+00:00</updated>
+    <id>https://mattcasmith.net/2026/12/06/ai-cyber-security-artex-encryption</id>
+    <content type="html"><![CDATA[Agentic attack frameworks, AI-discovered vulnerabilities, and NSA encryption warnings – AI's impact in cyber security has left theory and entered reality. Now defenders must separate the threats from the hype. | <a href="https://mattcasmith.net/2026/12/06/ai-cyber-security-artex-encryption">Read full post >></a>]]></content>
+  </entry>
   
   <entry>
     <title>GTA VI, the Gell-Mann amnesia effect, and presence</title>
@@ -89,15 +98,6 @@
     <updated>2026-10-04T10:28:00+00:00</updated>
     <id>https://mattcasmith.net/2026/10/04/manchester-city-premier-league-verdict</id>
     <content type="html"><![CDATA[In the biggest scandal in football history, an independent commission has found Man City guilty of breaking Premier League financial rules. With the verdict out, the battle of the narratives has commenced. | <a href="https://mattcasmith.net/2026/10/04/manchester-city-premier-league-verdict">Read full post >></a>]]></content>
-  </entry>
-  
-  <entry>
-    <title>The hidden cost of punishing customers for mistakes</title>
-    <link href="https://mattcasmith.net/2026/09/27/free-trials-psychology" rel="alternate" type="text/html"/>
-    <published>2026-09-27T16:21:00+00:00</published>
-    <updated>2026-09-27T16:21:00+00:00</updated>
-    <id>https://mattcasmith.net/2026/09/27/free-trials-psychology</id>
-    <content type="html"><![CDATA[Free trials are all the rage, but paid auto-renewals pose real risks to users' relationship with your brand. Is the short-term revenue boost worth giving customers a negative feeling that could last much longer? | <a href="https://mattcasmith.net/2026/09/27/free-trials-psychology">Read full post >></a>]]></content>
   </entry>
   
 </feed>
